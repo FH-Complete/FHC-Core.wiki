@@ -1,0 +1,54 @@
+Developer Guide
+===============
+:toc: right
+
+== Architektur
+
+=== FH-Complete 3.1
+:leveloffset: 3
+include::architecture/fhcomplete31.asciidoc[]
+
+:leveloffset: 0
+
+=== FH-Complete 3.2 (CI-Hybrid)
+:leveloffset: 3
+include::architecture/fhcomplete32.asciidoc[]
+
+:leveloffset: 0
+
+=== Fh-Complete 4.0
+:leveloffset: 3
+include::architecture/fhcomplete40.asciidoc[]
+
+:leveloffset: 0
+
+<<<
+
+== Coding Styles
+:leveloffset: 2
+include::CodingStyles.asciidoc[]
+
+:leveloffset: 0
+
+<<<
+
+== Messaging
+
+=== FH-Complete 3.1
+:leveloffset: 3
+include::messaging/fhcomplete31.asciidoc[]
+
+:leveloffset: 0
+
+=== FH-Complete 3.2 (CI-Hybrid)
+:leveloffset: 3
+include::messaging/fhcomplete32.asciidoc[]
+
+:leveloffset: 0
+
+=== Fh-Complete 4.0
+:leveloffset: 3
+include::messaging/fhcomplete40.asciidoc[]
+
+:leveloffset: 0
+
