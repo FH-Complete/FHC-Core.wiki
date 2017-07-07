@@ -1,3 +1,2 @@
 * link:Installation[Installation]
-* link:Dokumentation[Dokumentation]
 * link:DeveloperGuide[Developer-Guide]
