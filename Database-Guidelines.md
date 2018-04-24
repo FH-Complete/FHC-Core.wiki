@@ -5,8 +5,6 @@
 * Views must be prefixed with "vw_"
 * Foreignkey Columns should be named like the primary key:
    * e.g. tbl_person.person_id <==> tbl_benutzer.person_id
-* Underline should only be used to Name m:n Tables or for prefixing
-   * e.g. tbl_prestudentstatus instead of tbl_budget_position
 * Keys are always prefixed with the Keytype and contain the Table and Column Name
    * PrimaryKeys are prefixed with pk_
    * UniqueKeys are prefixed with uk_
